@@ -11,6 +11,7 @@ export const collections: Collection[] = [
     flower: "rose",
     color: "#D9A6A5",
     tone: "rose",
+    image: 'images/collections/rose-bouquet.jpg'
   },
   {
     slug: "tulips",

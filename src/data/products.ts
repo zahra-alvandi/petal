@@ -16,6 +16,12 @@ export const products: Product[] = [
   {
     slug: "rose-bouquet",
     name: "Rosé Bouquet",
+    image: "/images/products/rose-bouquet1.jpg",
+    gallery: [
+      "/images/products/single-rose.jpg",
+      "/images/products/rose-bouquet-2.jpg",
+      "/images/products/rose-bouquet-3.jpg",
+    ],
     price: 1450000,
     category: "roses",
     flower: "bouquet",
@@ -29,6 +35,7 @@ export const products: Product[] = [
   {
     slug: "single-rose",
     name: "Single Rose",
+    image: "/images/products/single-rose.jpg",
     price: 140000,
     category: "roses",
     flower: "rose",
