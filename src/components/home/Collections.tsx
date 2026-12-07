@@ -1,5 +1,5 @@
 import { collections } from "../../data/collections";
-import CollectionTile from "../product/CollectionTile";
+import CollectionTile from "../product/CollectionTitle";
 import Reveal from "../ui/Reveal";
 import SectionHead from "../ui/SectionHead";
 

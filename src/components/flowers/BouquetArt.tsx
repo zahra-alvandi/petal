@@ -2,7 +2,6 @@ import type { PackagingId, Stem } from "../../types";
 import { mix } from "../../lib/color";
 import FlowerHead from "./FlowerHead";
 
-// Head positions (relative to the bouquet centre), filled in this order.
 const SLOTS: [number, number][] = [
   [0, 0],
   [-40, -10],
