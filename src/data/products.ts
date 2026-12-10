@@ -69,6 +69,12 @@ export const products: Product[] = [
     colors: warm,
     description:
       "A graceful tulip with a softly curved stem, made to stand in any vase for years.",
+    image: "images/products/single-tulip1.jpg",
+    gallery: [
+      "/images/products/single-tulip1.jpg",
+      "/images/products/single-tulip-2.jpg",
+      "/images/products/single-tulip-3.jpg",
+    ],
   },
   {
     slug: "tulip-bunch",
@@ -81,6 +87,7 @@ export const products: Product[] = [
     colors: warm,
     description:
       "Seven tulips tied together, bright in spring and just as bright all year.",
+    image: "images/products/tulip-bunch.jpg",
   },
   {
     slug: "daisy-posy",
@@ -93,6 +100,7 @@ export const products: Product[] = [
     featured: true,
     description:
       "A fresh little posy of daisies with golden centres. Light, cheerful and easy to place anywhere.",
+    image: "images/products/daisy-posy.jpg",
   },
   {
     slug: "single-daisy",
@@ -104,6 +112,7 @@ export const products: Product[] = [
     tone: "rose",
     description:
       "One daisy, small and sweet. Tuck it into a book, a card or a gift box.",
+    image: "/images/products/single-daisy.jpg",
   },
   {
     slug: "autumn-bouquet",
@@ -116,6 +125,7 @@ export const products: Product[] = [
     featured: true,
     description:
       "Warm peach and amber tones in a full seasonal bouquet, finished with kraft-coloured wrapping.",
+    image: "images/products/autumn-bouquet.jpg",
   },
   {
     slug: "spring-bouquet",
@@ -127,6 +137,7 @@ export const products: Product[] = [
     tone: "sage",
     description:
       "Lilac and cream blooms for the first warm days. Light, soft and made to be given.",
+    image: "images/products/spting-bouquet.jpg",
   },
   {
     slug: "sunflower-stem",
@@ -138,6 +149,7 @@ export const products: Product[] = [
     tone: "beige",
     description:
       "A sunny sunflower with a deep, textured centre. It brightens a room all year long.",
+    image: "images/product/sunflower-stem.jpg",
   },
   {
     slug: "lily-stem",
@@ -149,6 +161,7 @@ export const products: Product[] = [
     tone: "rose",
     description:
       "An elegant lily with six pointed petals and delicate stamens.",
+    image: "images/products/lily-stem.jpg",
   },
 ];
 

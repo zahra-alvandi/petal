@@ -20,6 +20,7 @@ export const collections: Collection[] = [
     flower: "tulip",
     color: "#E3B9AE",
     tone: "beige",
+    image: 'images/collections/tulips.jpg'
   },
   {
     slug: "daisies",
@@ -28,6 +29,7 @@ export const collections: Collection[] = [
     flower: "daisy",
     color: "#FBF8F2",
     tone: "sage",
+    image: 'images/collections/daisies.jpg'
   },
   {
     slug: "seasonal",
@@ -36,6 +38,7 @@ export const collections: Collection[] = [
     flower: "bouquet",
     color: "#DCB69A",
     tone: "beige",
+    image: 'images/collections/seasonal-bouquets.jpg'
   },
 ];
 
