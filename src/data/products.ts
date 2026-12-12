@@ -56,6 +56,7 @@ export const products: Product[] = [
     colors: pinks,
     description:
       "Three roses tied with a ribbon. A quiet, simple way to say thank you.",
+    image: "images/products/rose-trio.jpg",
   },
   {
     slug: "single-tulip",
@@ -137,7 +138,7 @@ export const products: Product[] = [
     tone: "sage",
     description:
       "Lilac and cream blooms for the first warm days. Light, soft and made to be given.",
-    image: "images/products/spting-bouquet.jpg",
+    image: "images/products/spring-bouquet.jpg",
   },
   {
     slug: "sunflower-stem",
@@ -149,7 +150,7 @@ export const products: Product[] = [
     tone: "beige",
     description:
       "A sunny sunflower with a deep, textured centre. It brightens a room all year long.",
-    image: "images/product/sunflower-stem.jpg",
+    image: 'images/products/sunflower-stem.jpg',
   },
   {
     slug: "lily-stem",
